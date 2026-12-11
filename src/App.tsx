@@ -14,6 +14,8 @@ import { Contact } from './pages/Contact';
 import { NotFound } from './pages/NotFound';
 import './App.css';
 
+
+
 // Loading fallback component
 const LoadingFallback = () => (
   <div className="min-h-screen flex items-center justify-center">

@@ -347,7 +347,7 @@ export const Contact = () => {
                   </div>
                   <div className="text-sm text-neutral-400">
                     <div className="mb-2">Response time: Within 24 hours</div>
-                    <div>Time zone: IST (UTC+5:30)</div>
+                    <div>Time zone: EAT (UTC+3)</div>
                   </div>
                 </div>
               </div>
@@ -360,13 +360,22 @@ export const Contact = () => {
                 <div className="grid grid-cols-3 gap-4">
                   {socialLinks.map((link) => {
                     const IconComponent = link.icon;
+                    const className = `flex flex-col items-center p-4 bg-bg-surface rounded-lg text-neutral-400 ${link.color} transition-all duration-200 hover:scale-105 hover:shadow-card`;
+                    if (!link.url) {
+                      return (
+                        <div key={link.name} className={className}>
+                          <IconComponent size={24} className="mb-2" />
+                          <span className="text-xs font-mono">{link.name}</span>
+                        </div>
+                      );
+                    }
                     return (
                       <a
                         key={link.name}
                         href={link.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`flex flex-col items-center p-4 bg-bg-surface rounded-lg text-neutral-400 ${link.color} transition-all duration-200 hover:scale-105 hover:shadow-card`}
+                        className={className}
                       >
                         <IconComponent size={24} className="mb-2" />
                         <span className="text-xs font-mono">{link.name}</span>

@@ -165,6 +165,7 @@ const EnhancedCaseStudies: React.FC = () => {
         </AnimatePresence>
 
         {/* Call to Action */}
+        <CaseStudyCTA />
         <CaseStudyCTA
           onStart={() => navigate('/contact')}
           onDownload={() => window.print()}

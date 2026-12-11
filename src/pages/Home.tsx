@@ -197,7 +197,7 @@ export const Home = () => {
         </div>
       </section>
 
-      {/* Featured Infrastructure Project Section */}
+      {/* Featured Product Section */}
       <section className="py-24 relative z-10 bg-bg-surface/30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -208,10 +208,10 @@ export const Home = () => {
             className="text-center mb-12"
           >
             <h2 className="font-mono text-3xl md:text-4xl font-bold text-primary-500 mb-4">
-              Featured Infrastructure
+              Featured Product
             </h2>
             <p className="text-neutral-400">
-              Production-grade systems built with modern DevOps practices
+              AI-powered product design and engineering with real-world business workflows
             </p>
           </motion.div>
 
@@ -225,29 +225,28 @@ export const Home = () => {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="font-mono text-2xl font-bold text-primary-500 mb-4">
-                  Kubernetes Monitoring Stack
+                  PropMail AI
                 </h3>
                 <p className="text-neutral-300 leading-relaxed mb-6">
-                  Complete observability infrastructure for production Kubernetes clusters. 
-                  Automated deployment, multi-environment support, and real-time alerting.
+                  A production-ready AI email drafting platform for real estate professionals. It combines a polished Next.js app, secure user flows, AI-generated offer and outreach messaging, and a marketplace ecosystem for reusable email templates.
                 </p>
                 <div className="space-y-3">
                   <div className="flex items-start">
                     <span className="text-accent-500 mr-3">▸</span>
                     <span className="text-neutral-300">
-                      <span className="font-semibold text-primary-500">Deployment Time:</span> Automated in under 5 minutes
+                      <span className="font-semibold text-primary-500">Problem solved:</span> Context-aware email generation for follow-ups, offers, and objections
                     </span>
                   </div>
                   <div className="flex items-start">
                     <span className="text-accent-500 mr-3">▸</span>
                     <span className="text-neutral-300">
-                      <span className="font-semibold text-primary-500">Monitoring Coverage:</span> 99.9% uptime SLA maintained
+                      <span className="font-semibold text-primary-500">AI stack:</span> Genkit with multi-model fallback and robust production telemetry
                     </span>
                   </div>
                   <div className="flex items-start">
                     <span className="text-accent-500 mr-3">▸</span>
                     <span className="text-neutral-300">
-                      <span className="font-semibold text-primary-500">IaC Driven:</span> 100% Terraform-provisioned
+                      <span className="font-semibold text-primary-500">Commercial layer:</span> Stripe billing, usage logic, and scalable Firebase backend architecture
                     </span>
                   </div>
                 </div>
@@ -255,32 +254,32 @@ export const Home = () => {
 
               <div>
                 <div className="bg-bg-page border border-neutral-700 rounded-lg p-6 font-mono text-sm">
-                  <div className="text-accent-500 mb-4">$ stack --list</div>
+                  <div className="text-accent-500 mb-4">$ project --show propmail</div>
                   <div className="space-y-2 text-neutral-300">
                     <div>
-                      <span className="text-primary-500">Cloud</span>
+                      <span className="text-primary-500">Frontend</span>
                       <span className="text-neutral-600"> ──</span>
-                      <span className="ml-2">AWS • Azure</span>
+                      <span className="ml-2">Next.js • React • Tailwind</span>
                     </div>
                     <div>
-                      <span className="text-primary-500">Orchestration</span>
+                      <span className="text-primary-500">AI</span>
                       <span className="text-neutral-600"> ──</span>
-                      <span className="ml-2">Kubernetes</span>
+                      <span className="ml-2">Genkit • Gemini • OpenAI</span>
                     </div>
                     <div>
-                      <span className="text-primary-500">Observability</span>
+                      <span className="text-primary-500">Data</span>
                       <span className="text-neutral-600"> ──</span>
-                      <span className="ml-2">Prometheus • Grafana • Loki</span>
+                      <span className="ml-2">Firebase • Firestore</span>
                     </div>
                     <div>
-                      <span className="text-primary-500">Infrastructure</span>
+                      <span className="text-primary-500">Payments</span>
                       <span className="text-neutral-600"> ──</span>
-                      <span className="ml-2">Terraform • Docker</span>
+                      <span className="ml-2">Stripe • Freemium billing</span>
                     </div>
                     <div>
-                      <span className="text-primary-500">CI/CD</span>
+                      <span className="text-primary-500">Ops</span>
                       <span className="text-neutral-600"> ──</span>
-                      <span className="ml-2">GitHub Actions</span>
+                      <span className="ml-2">Sentry • PostHog • Vercel</span>
                     </div>
                   </div>
                 </div>
@@ -294,7 +293,7 @@ export const Home = () => {
               viewport={{ once: true }}
               className="mt-8 flex flex-wrap gap-3"
             >
-              {['Kubernetes', 'Terraform', 'Prometheus', 'Grafana', 'GitHub Actions', 'IaC'].map((tech) => (
+              {['Next.js', 'Firebase', 'Genkit AI', 'Stripe', 'Tailwind CSS', 'AI SaaS'].map((tech) => (
                 <span
                   key={tech}
                   className="px-3 py-1 bg-primary-500/10 border border-primary-500/30 text-primary-400 rounded-md text-sm font-mono hover:border-primary-500/60 transition-all"

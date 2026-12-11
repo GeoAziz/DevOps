@@ -105,6 +105,33 @@ export const PROJECTS = [
     websiteLink: 'https://neerajchandra.onrender.com/',
   },
   {
+    title: 'AI Content Repurposer — Transform Long-Form Content Into Short-Form Assets',
+    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+    description: 'Built a Next.js content workspace that helps users turn articles, transcripts, and long-form ideas into Twitter/X threads, LinkedIn posts, email newsletters, and short video scripts using AI. Includes credit-based generation, secure auth, dashboard workflows, and generation history tracking.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Tailwind CSS', 'Genkit AI', 'Stripe', 'Authentication'],
+    category: 'fullstack',
+    githubLink: 'https://github.com/GeoAziz/AI-Content-Repurposer',
+    websiteLink: '',
+  },
+  {
+    title: 'PropMail AI — AI Email Assistant for Real Estate',
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80',
+    description: 'Built an AI-powered email drafting platform for real estate professionals with context-aware outreach, objection handling, offer follow-ups, and template marketplace workflows. Includes Genkit-powered multi-model fallbacks, secure auth, detailed usage tracking, and Stripe-powered billing.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Genkit AI', 'Tailwind CSS', 'Stripe', 'PostHog', 'Sentry'],
+    category: 'fullstack',
+    githubLink: 'https://github.com/kernelghost/PropMail-AI',
+    websiteLink: '',
+  },
+  {
+    title: 'ZilaCart — Multi-Vendor Marketplace for Kenya',
+    image: '/zilacart-cover.jpg',
+    description: 'Built a multi-vendor marketplace for Kenya with customer, vendor, and admin portals for product moderation, order management, payouts, and refunds. Includes an AI-powered customer support chatbot.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'Firebase', 'Genkit AI', 'Tailwind CSS', 'Redis', 'Docker', 'Kubernetes', 'Terraform'],
+    category: 'fullstack',
+    githubLink: 'https://github.com/GeoAziz/mart',
+    websiteLink: '',
+  },
+  {
     title: 'BioScan — AI-Powered Biometric Monitoring',
     image: '/bioscan-cover.png',
     description: 'Real-time holographic dashboard for monitoring patient vitals with AI-powered triage, health summaries, and proactive recommendations. Features emergency alerts, timeline analysis, and secure authentication with Firebase.',
@@ -125,13 +152,13 @@ export const PROJECTS = [
 ];
 
 export const CONTACT = {
-  address: 'Hyderabad, Telangana, India',
-  phoneNo: '+91 9000600559',
-  email: 'neerajnakka.n@gmail.com',
+  address: 'Nairobi, Kenya',
+  phoneNo: '0708662185',
+  email: 'elvismishael8@gmail.com',
   social: {
-    github: 'https://github.com/neerajnakka',
-    linkedin: 'https://linkedin.com/in/neerajchandran',
-    twitter: 'https://twitter.com/neerajnakka',
+    github: 'https://github.com/GeoAziz/',
+    linkedin: 'http://www.linkedin.com/in/elvis-mishael-ba192725b',
+    twitter: '',
   }
 };
 

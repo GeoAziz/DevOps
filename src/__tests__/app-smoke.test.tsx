@@ -7,7 +7,7 @@ describe('App smoke test', () => {
     render(<App />);
 
     expect(screen.getByText(/whoami/i)).toBeTruthy();
-    expect(screen.getAllByRole('navigation').length).toBeGreaterThanOrEqual(1);
+    expect(screen.getAllByRole('navigation').length).toBeGreaterThanOrEqual(2);
     expect(screen.getByText(/skip to main content/i)).toBeTruthy();
     expect(screen.getByLabelText(/devops portfolio home/i)).toBeTruthy();
   });
